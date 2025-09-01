@@ -1,0 +1,1 @@
+# AK39XXEV330-tuya-WiFi-cam
