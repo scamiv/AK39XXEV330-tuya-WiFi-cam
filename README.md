@@ -17,7 +17,7 @@
     → stream not working
 - **Tuya app:** not tested. In AP mode with no Tuya cloud, no video is exposed.
 - **UART:** RX/TX accessible, provides debug logs, requires login.
-
+- also known as Anyka V330 (v380)
 
 ---
 
