@@ -1,5 +1,8 @@
 # AK39XXEV330-tuya-WiFi-cam
 
+Status: root, no added functionality.
+
+
 Purchased from aliexpress
 
 https://de.aliexpress.com/item/1005006881775972.html
@@ -40,3 +43,6 @@ root:kRVZynxtm9Jac:0:0:99999:7:::
 Decodes to: **AK2040jk**
 
 also found by https://www.whid.ninja/blog/snhack-attack-how-hackers-could-turn-your-smart-pet-feeder-into-an-all-you-can-eat-buffet easier to google once you know...
+
+same chip?
+https://github.com/guino/Merkury1080P
